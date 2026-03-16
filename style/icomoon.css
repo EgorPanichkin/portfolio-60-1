@@ -1,0 +1,32 @@
+@font-face {
+  font-family: "icomoon";
+  src: url("../webfonts/icomoon.eot?qs7g5d");
+  src:
+    url("../webfonts/icomoon.eot?qs7g5d#iefix") format("embedded-opentype"),
+    url("../webfonts/icomoon.ttf?qs7g5d") format("truetype"),
+    url("../webfonts/icomoon.woff?qs7g5d") format("woff"),
+    url("../webfonts/icomoon.svg?qs7g5d#icomoon") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="icon-"],
+[class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: "icomoon" !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-html:before {
+  content: "\e900";
+}
